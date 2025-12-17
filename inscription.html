@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulaire d'inscription</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="evenement.html">L'événement</a></li>
+                <li><a href="programme.html">Le programme</a></li>
+                <li><a href="informations.html">Informations pratiques</a></li>
+                <li><a href="inscription.html">Inscription</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="formulaire">
+            <h1>Formulaire d'inscription</h1>
+            <form action="#" method="POST">
+                <label for="nom">Nom :</label>
+                <input type="text" id="nom" name="nom" required><br><br>
+
+                <label for="prenom">Prénom :</label>
+                <input type="text" id="prenom" name="prenom" required><br><br>
+
+                <label for="email">Email :</label>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <label for="event">Choisir l'événement :</label>
+                <select id="event" name="event">
+                    <option value="1">Tournoi</option>
+                    <option value="2">Concours de Dunk</option>
+                    <option value="3">Concours de Tir à 3 points</option>
+                </select><br><br>
+
+                <input type="submit" value="S'inscrire">
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Site réalisé par Florian WOLF</p>
+    </footer>
+</body>
+</html>
